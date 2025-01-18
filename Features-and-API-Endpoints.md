@@ -1,8 +1,3 @@
-## Overview
-The Product Service is a RESTful API designed to manage product entries and their price history. It provides endpoints to create, read, update, and delete product data, as well as read product price history. 
-
-This solution uses Docker for containerization, making it easy to run on macOS, Linux, and Windows.
-
 ## Features
 - Create new products
 - Retrieve product details by Id
