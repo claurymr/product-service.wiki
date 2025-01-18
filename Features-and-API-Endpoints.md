@@ -9,7 +9,7 @@
 
 ## API Endpoints
 
-### Create a Product
+### Create Product
 - **URL:** `/products`
 - **Method:** `POST`
 - **Authorization:** `Bearer`
@@ -56,7 +56,7 @@
     ]
     ```
 
-### Get a Product by Id
+### Get Product by Id
 - **URL:** `/products/{id}`
 - **Method:** `GET`
 - **Authorization:** `Bearer`
@@ -73,7 +73,7 @@
     }
     ```
 
-### Get a Product by Category
+### Get Product by Category
 - **URL:** `/products/categories/{category}`
 - **Method:** `GET`
 - **Authorization:** `Bearer`
@@ -90,7 +90,7 @@
     }
     ```
 
-### Update a Product
+### Update Product
 - **URL:** `/products/{id}`
 - **Method:** `PUT`
 - **Authorization:** `Bearer`
@@ -139,7 +139,7 @@
     ]
     ```
 
-### Delete a Product
+### Delete Product
 - **URL:** `/products/{id}`
 - **Method:** `DELETE`
 - **Authorization:** `Bearer`
