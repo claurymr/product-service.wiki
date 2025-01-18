@@ -8,4 +8,4 @@ Welcome to the Product Service Wiki!
 > - [Product Service](https://github.com/claurymr/product-service) (this repository)
 > - [Inventory Service](https://github.com/claurymr/inventory-service)
 
-> The service will be available at `http://localhost:8080` or `https://localhost:8081`.
+The service will be available at `http://localhost:8080` or `https://localhost:8081`.
