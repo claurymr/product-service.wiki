@@ -7,6 +7,8 @@
 - List products by category
 - List price history of products
 
+> The service will be available at `http://localhost:8080` or `https://localhost:8081`.
+
 ## API Endpoints
 
 ### Create Product
