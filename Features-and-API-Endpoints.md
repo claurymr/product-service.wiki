@@ -16,16 +16,16 @@
 - **Request Body:**
     ```json
     {
-        "name": "Product Name",
-        "description": "Product Description",
-        "price": 100.00,
-        "category": "Category Name",
-        "sku": "Sku Code"
+        "name": "string",
+        "description": "string",
+        "price": "decimal",
+        "category": "string",
+        "sku": "string"
     }
     ```
 - **Response: 201 Created**
     ```Guid
-    "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
+    "uuid"
     ```
 
 ### Get All Products
@@ -36,22 +36,22 @@
     ```json
     [
         {
-            "id": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
-            "name": "Product Name",
-            "description": "Product Description",
-            "price": 100.00,
+            "id": "uuid",
+            "name": "string",
+            "description": "string",
+            "price": "decimal",
             "currency": null,
-            "category": "Category Name",
-            "sku": "Sku Code"
+            "category": "string",
+            "sku": "string"
         },
         {
-            "id": 2,
-            "name": "Another Product",
-            "description": "Another Description",
-            "price": 200.00,
+            "id": "uuid",
+            "name": "string",
+            "description": "string",
+            "price": "decimal",
             "currency": null,
-            "category": "Category Name",
-            "sku": "Sku Code"
+            "category": "string",
+            "sku": "string"
         }
     ]
     ```
@@ -63,13 +63,13 @@
 - **Response: 200 Ok**
     ```json
     {
-        "id": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
-        "name": "Product Name",
-        "description": "Product Description",
-        "price": 100.00,
+        "id": "uuid",
+        "name": "string",
+        "description": "string",
+        "price": "decimal",
         "currency": null,
-        "category": "Category Name",
-        "sku": "Sku Code"
+        "category": "string",
+        "sku": "string"
     }
     ```
 
@@ -80,13 +80,13 @@
 - **Response: 200 Ok**
     ```json
     {
-        "id": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
-        "name": "Product Name",
-        "description": "Product Description",
-        "price": 100.00,
+        "id": "uuid",
+        "name": "string",
+        "description": "string",
+        "price": "decimal",
         "currency": null,
-        "category": "Category Name",
-        "sku": "Sku Code"
+        "category": "string",
+        "sku": "string"
     }
     ```
 
@@ -97,11 +97,11 @@
 - **Request Body:**
     ```json
     {
-        "name": "Updated Product Name",
-        "description": "Updated Product Description",
-        "price": 150.00,
-        "category": "Category Name",
-        "sku": "Sku Code"
+        "name": "string",
+        "description": "string",
+        "price": "decimal",
+        "category": "string",
+        "sku": "string"
     }
     ```
 - **Response: 204 NoContent**
@@ -115,32 +115,39 @@
     ```json
     [
         {
-            "id": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
-            "productId": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
-            "productName": "Product Name",
-            "productSku": "Sku Code",
-            "oldPrice": 90.00,
-            "newPrice": 100.00,
-            "currency": "USD",
-            "action": "Increased",
-            "timestamp": "2023-10-01T12:00:00Z"
+            "id": "uuid",
+            "productId": "uuid",
+            "productName": "string",
+            "productSku": "string",
+            "oldPrice": "decimal",
+            "newPrice": "decimal",
+            "currency": "string",
+            "action": "ActionType",
+            "timestamp": "datetime"
         },
         {
-            "id": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
-            "productId": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
-            "productName": "Another Product",
-            "productSku": "AnotherSkuCode",
-            "oldPrice": 180.00,
-            "newPrice": 200.00,
-            "currency": "USD",
-            "action": "Increased",
-            "timestamp": "2023-10-02T12:00:00Z"
+            "id": "uuid",
+            "productId": "uuid",
+            "productName": "string",
+            "productSku": "string",
+            "oldPrice": "decimal",
+            "newPrice": "decimal",
+            "currency": "string",
+            "action": "ActionType",
+            "timestamp": "datetime"
         }
     ]
     ```
+    #### ActionType
+    - **Entry** = 0 = "entry"
+    - **Increased** = 1 = "increased"
+    - **Reduced** = 2 = "reduced"
+    - **Exit** = 3 = "exit"
 
 ### Delete Product
 - **URL:** `/products/{id}`
 - **Method:** `DELETE`
 - **Authorization:** `Bearer`
 - **Response: 204 NoContent**
+
+
